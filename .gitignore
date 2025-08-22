@@ -1,0 +1,32 @@
+# SANAL ORTAM
+venv/
+.venv/
+env/
+.env/
+
+# CACHE & PYTHON
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# JUPYTER CHECKPOINT
+.ipynb_checkpoints/
+
+# MODEL & CHECKPOINT
+*.h5
+*.keras
+*.ckpt
+*.pth
+*.pt
+checkpoint/
+
+# CSV / BÜYÜK DATASET
+*.csv
+data/
+datasets/
+
+# SADECE KOD DOSYALARI GİTSİN
+!*.py
+!*.ipynb
+!*.md
